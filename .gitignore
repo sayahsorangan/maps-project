@@ -38,7 +38,16 @@ testem.log
 .DS_Store
 Thumbs.db
 
+# Environment secrets — OWASP A04 (Cryptographic Failures)
+.env
+.env.local
+.env.*.local
+
 .nx/cache
 .nx/workspace-data
 .claude/worktrees
 .claude/settings.local.json
+
+# Next.js
+.next
+out
